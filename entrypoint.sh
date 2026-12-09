@@ -1,6 +1,7 @@
 #!/bin/sh
 set -e
 
+echo /usr/sbin/nologin >> /etc/shells
 FTP_USER="${FTP_USER:-nvrupload}"
 FTP_PASS="${FTP_PASS:?ERROR: set FTP_PASS in .env}"
 SERVER_IP="${SERVER_IP:?ERROR: set SERVER_IP to your servers public IPv4 in .env}"
