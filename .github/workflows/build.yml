@@ -26,4 +26,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/eikogel/nvr-ftps:main
+          tags: ghcr.io/${{ steps.owner.outputs.name }}/nvr-ftps:main
