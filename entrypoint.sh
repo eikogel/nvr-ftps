@@ -1,6 +1,7 @@
 #!/bin/sh
 set -e
 
+mkdir -p /var/run/vsftpd/empty
 echo /usr/sbin/nologin >> /etc/shells
 FTP_USER="${FTP_USER:-nvrupload}"
 FTP_PASS="${FTP_PASS:?ERROR: set FTP_PASS in .env}"
